@@ -1,6 +1,0 @@
-build/
-*.exe
-*.o
-*.out
-.vscode/
-.vs/
